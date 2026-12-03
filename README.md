@@ -7,6 +7,11 @@ single forward pass instead of decoding a rationale, so the loop can afford thou
 decision model targeted at under 100 ms per decision, a continually learning reasoner that reads the same trajectory stream, and a bootstrap that initialises that
 reasoner from a larger teacher model rather than from scratch.
 
+> **Status: work in progress.** The research loop, trajectory schema and specs run daily, but the models are early: the current milestone is the first clean
+end-to-end training run with published measurements and benchmarks — throughput, loss curves, memory and decision-latency numbers do not exist as a standard suite
+yet. Figures quoted in this README are upstream's own results or early probes recorded in the linked spec docs, and are labeled as such. Expect the architecture, the
+numbers and the API to move.
+
 > **Based on [mini-AGI](https://github.com/volotat/mini-AGI)**, a continually learning byte-level language model by Alexey Borsky, MIT licensed.
 
 ## What mini-AGI is
