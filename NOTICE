@@ -1,0 +1,7 @@
+instinct-reflect
+Copyright 2026 Zakaria Mohammed Belkhayat
+
+This project builds on mini-AGI (https://github.com/volotat/mini-AGI),
+Copyright 2026 Alexey Borsky, licensed under the MIT License. Any
+redistributed copies of mini-AGI code (e.g. the vendored tree at
+vendor/mini-AGI) retain their original MIT license text and notice.
